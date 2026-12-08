@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T01:58:10.007Z",
+  "updatedAt": "2026-12-08T06:30:02.484Z",
   "lastTradingDay": "2026-12-04",
-  "source": "official-nordea",
-  "runId": 1796435890789,
+  "source": "partial-official-2-of-3",
+  "runId": 1796711403122,
   "items": [
     {
       "name": "Nordea Empower Europe Fund BQ",
@@ -10,7 +10,7 @@
       "currency": "EUR",
       "price": 115.6017,
       "marketDate": "2026-12-04",
-      "updatedAt": "2026-12-05T01:58:10.007Z",
+      "updatedAt": "2026-12-08T06:30:02.484Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -318,9 +318,10 @@
       "currency": "DKK",
       "price": 154.3309,
       "marketDate": "2026-12-03",
-      "updatedAt": "2026-12-05T01:58:10.007Z",
-      "source": "official-nordea",
+      "updatedAt": "2026-12-08T06:30:02.484Z",
+      "source": "previous-safe",
       "historyVersion": 2,
+      "warning": "Kurs 154194 ligger uden for sikkerhedsgrænsen",
       "history": [
         {
           "date": "2026-07-17T12:00:00.000Z",
@@ -668,9 +669,9 @@
       "name": "Nordea Invest Global Enhanced KL 1",
       "isin": "DK0060949881",
       "currency": "DKK",
-      "price": 239.7112,
-      "marketDate": "2026-12-03",
-      "updatedAt": "2026-12-05T01:58:10.007Z",
+      "price": 236.8194,
+      "marketDate": "2026-12-04",
+      "updatedAt": "2026-12-08T06:30:02.484Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -1025,6 +1026,10 @@
         {
           "date": "2026-12-03T12:00:00.000Z",
           "price": 239.7112
+        },
+        {
+          "date": "2026-12-04T12:00:00.000Z",
+          "price": 236.8194
         }
       ]
     }
