@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-08T06:30:02.484Z",
-  "lastTradingDay": "2026-12-04",
+  "updatedAt": "2026-12-09T04:13:53.641Z",
+  "lastTradingDay": "2026-12-08",
   "source": "partial-official-2-of-3",
-  "runId": 1796711403122,
+  "runId": 1796789634246,
   "items": [
     {
       "name": "Nordea Empower Europe Fund BQ",
       "isin": "LU3076185670",
       "currency": "EUR",
-      "price": 115.6017,
-      "marketDate": "2026-12-04",
-      "updatedAt": "2026-12-08T06:30:02.484Z",
+      "price": 113.8917,
+      "marketDate": "2026-12-08",
+      "updatedAt": "2026-12-09T04:13:53.641Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -309,6 +309,10 @@
         {
           "date": "2026-12-04T12:00:00.000Z",
           "price": 115.6017
+        },
+        {
+          "date": "2026-12-08T12:00:00.000Z",
+          "price": 113.8917
         }
       ]
     },
@@ -318,10 +322,10 @@
       "currency": "DKK",
       "price": 154.3309,
       "marketDate": "2026-12-03",
-      "updatedAt": "2026-12-08T06:30:02.484Z",
+      "updatedAt": "2026-12-09T04:13:53.641Z",
       "source": "previous-safe",
       "historyVersion": 2,
-      "warning": "Kurs 154194 ligger uden for sikkerhedsgrænsen",
+      "warning": "Kurs 153856 ligger uden for sikkerhedsgrænsen",
       "history": [
         {
           "date": "2026-07-17T12:00:00.000Z",
@@ -669,9 +673,9 @@
       "name": "Nordea Invest Global Enhanced KL 1",
       "isin": "DK0060949881",
       "currency": "DKK",
-      "price": 236.8194,
-      "marketDate": "2026-12-04",
-      "updatedAt": "2026-12-08T06:30:02.484Z",
+      "price": 234.37,
+      "marketDate": "2026-12-07",
+      "updatedAt": "2026-12-09T04:13:53.641Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -1030,6 +1034,10 @@
         {
           "date": "2026-12-04T12:00:00.000Z",
           "price": 236.8194
+        },
+        {
+          "date": "2026-12-07T12:00:00.000Z",
+          "price": 234.37
         }
       ]
     }
