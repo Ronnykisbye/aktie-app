@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-09T04:13:53.641Z",
-  "lastTradingDay": "2026-12-08",
-  "source": "partial-official-2-of-3",
-  "runId": 1796789634246,
+  "updatedAt": "2026-12-10T08:27:29.924Z",
+  "lastTradingDay": "2026-12-09",
+  "source": "official-nordea",
+  "runId": 1796891251021,
   "items": [
     {
       "name": "Nordea Empower Europe Fund BQ",
       "isin": "LU3076185670",
       "currency": "EUR",
-      "price": 113.8917,
-      "marketDate": "2026-12-08",
-      "updatedAt": "2026-12-09T04:13:53.641Z",
+      "price": 114.8581,
+      "marketDate": "2026-12-09",
+      "updatedAt": "2026-12-10T08:27:29.924Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -313,6 +313,10 @@
         {
           "date": "2026-12-08T12:00:00.000Z",
           "price": 113.8917
+        },
+        {
+          "date": "2026-12-09T12:00:00.000Z",
+          "price": 114.8581
         }
       ]
     },
@@ -320,12 +324,11 @@
       "name": "Nordea Invest Europe Enhanced KL 1",
       "isin": "DK0060949964",
       "currency": "DKK",
-      "price": 154.3309,
-      "marketDate": "2026-12-03",
-      "updatedAt": "2026-12-09T04:13:53.641Z",
-      "source": "previous-safe",
+      "price": 153.5513,
+      "marketDate": "2026-12-08",
+      "updatedAt": "2026-12-10T08:27:29.924Z",
+      "source": "official-nordea",
       "historyVersion": 2,
-      "warning": "Kurs 153856 ligger uden for sikkerhedsgrænsen",
       "history": [
         {
           "date": "2026-07-17T12:00:00.000Z",
@@ -666,6 +669,10 @@
         {
           "date": "2026-12-03T12:00:00.000Z",
           "price": 154.3309
+        },
+        {
+          "date": "2026-12-08T12:00:00.000Z",
+          "price": 153.5513
         }
       ]
     },
@@ -673,9 +680,9 @@
       "name": "Nordea Invest Global Enhanced KL 1",
       "isin": "DK0060949881",
       "currency": "DKK",
-      "price": 234.37,
-      "marketDate": "2026-12-07",
-      "updatedAt": "2026-12-09T04:13:53.641Z",
+      "price": 235.1022,
+      "marketDate": "2026-12-08",
+      "updatedAt": "2026-12-10T08:27:29.924Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -1038,6 +1045,10 @@
         {
           "date": "2026-12-07T12:00:00.000Z",
           "price": 234.37
+        },
+        {
+          "date": "2026-12-08T12:00:00.000Z",
+          "price": 235.1022
         }
       ]
     }
