@@ -1,19 +1,18 @@
 {
-  "updatedAt": "2026-12-15T14:44:52.433Z",
-  "lastTradingDay": "2026-12-14",
-  "source": "partial-official-1-of-3",
-  "runId": 1797345893137,
+  "updatedAt": "2026-12-16T08:57:47.866Z",
+  "lastTradingDay": "2026-12-15",
+  "source": "official-nordea",
+  "runId": 1797411469216,
   "items": [
     {
       "name": "Nordea Empower Europe Fund BQ",
       "isin": "LU3076185670",
       "currency": "EUR",
-      "price": 112.2291,
-      "marketDate": "2026-12-11",
-      "updatedAt": "2026-12-15T14:44:52.433Z",
-      "source": "previous-safe",
+      "price": 113.0579,
+      "marketDate": "2026-12-15",
+      "updatedAt": "2026-12-16T08:57:47.866Z",
+      "source": "official-nordea",
       "historyVersion": 2,
-      "warning": "Kurs 113582 ligger uden for sikkerhedsgrænsen",
       "history": [
         {
           "date": "2026-07-20T12:00:00.000Z",
@@ -326,6 +325,10 @@
         {
           "date": "2026-12-11T12:00:00.000Z",
           "price": 112.2291
+        },
+        {
+          "date": "2026-12-15T12:00:00.000Z",
+          "price": 113.0579
         }
       ]
     },
@@ -333,9 +336,9 @@
       "name": "Nordea Invest Europe Enhanced KL 1",
       "isin": "DK0060949964",
       "currency": "DKK",
-      "price": 150.8735,
-      "marketDate": "2026-12-14",
-      "updatedAt": "2026-12-15T14:44:52.433Z",
+      "price": 149.1111,
+      "marketDate": "2026-12-15",
+      "updatedAt": "2026-12-16T08:57:47.866Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -694,6 +697,10 @@
         {
           "date": "2026-12-14T12:00:00.000Z",
           "price": 150.8735
+        },
+        {
+          "date": "2026-12-15T12:00:00.000Z",
+          "price": 149.1111
         }
       ]
     },
@@ -701,12 +708,11 @@
       "name": "Nordea Invest Global Enhanced KL 1",
       "isin": "DK0060949881",
       "currency": "DKK",
-      "price": 230.9374,
-      "marketDate": "2026-12-10",
-      "updatedAt": "2026-12-15T14:44:52.433Z",
-      "source": "previous-safe",
+      "price": 226.4132,
+      "marketDate": "2026-12-15",
+      "updatedAt": "2026-12-16T08:57:47.866Z",
+      "source": "official-nordea",
       "historyVersion": 2,
-      "warning": "Kurs 229338 ligger uden for sikkerhedsgrænsen",
       "history": [
         {
           "date": "2026-07-17T12:00:00.000Z",
@@ -1079,6 +1085,10 @@
         {
           "date": "2026-12-10T12:00:00.000Z",
           "price": 230.9374
+        },
+        {
+          "date": "2026-12-15T12:00:00.000Z",
+          "price": 226.4132
         }
       ]
     }
