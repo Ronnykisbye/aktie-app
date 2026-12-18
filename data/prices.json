@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T22:57:02.276Z",
+  "updatedAt": "2026-12-18T22:58:17.234Z",
   "lastTradingDay": "2026-12-17",
-  "source": "official-nordea",
-  "runId": 1797548222969,
+  "source": "partial-official-2-of-3",
+  "runId": 1797634717559,
   "items": [
     {
       "name": "Nordea Empower Europe Fund BQ",
@@ -10,9 +10,10 @@
       "currency": "EUR",
       "price": 114.3859,
       "marketDate": "2026-12-17",
-      "updatedAt": "2026-12-17T22:57:02.276Z",
-      "source": "official-nordea",
+      "updatedAt": "2026-12-18T22:58:17.234Z",
+      "source": "previous-safe",
       "historyVersion": 2,
+      "warning": "Nordea svarede HTTP 522",
       "history": [
         {
           "date": "2026-07-20T12:00:00.000Z",
@@ -344,9 +345,9 @@
       "name": "Nordea Invest Europe Enhanced KL 1",
       "isin": "DK0060949964",
       "currency": "DKK",
-      "price": 147.8072,
-      "marketDate": "2026-12-16",
-      "updatedAt": "2026-12-17T22:57:02.276Z",
+      "price": 149.5047,
+      "marketDate": "2026-12-17",
+      "updatedAt": "2026-12-18T22:58:17.234Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -713,6 +714,10 @@
         {
           "date": "2026-12-16T12:00:00.000Z",
           "price": 147.8072
+        },
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "price": 149.5047
         }
       ]
     },
@@ -720,9 +725,9 @@
       "name": "Nordea Invest Global Enhanced KL 1",
       "isin": "DK0060949881",
       "currency": "DKK",
-      "price": 229.1285,
-      "marketDate": "2026-12-16",
-      "updatedAt": "2026-12-17T22:57:02.276Z",
+      "price": 234.9062,
+      "marketDate": "2026-12-17",
+      "updatedAt": "2026-12-18T22:58:17.234Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -1105,6 +1110,10 @@
         {
           "date": "2026-12-16T12:00:00.000Z",
           "price": 229.1285
+        },
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "price": 234.9062
         }
       ]
     }
