@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T23:40:23.112Z",
+  "updatedAt": "2026-12-25T23:30:04.420Z",
   "lastTradingDay": "2026-12-23",
   "source": "official-nordea",
-  "runId": 1798155623628,
+  "runId": 1798241404718,
   "items": [
     {
       "name": "Nordea Empower Europe Fund BQ",
@@ -10,7 +10,7 @@
       "currency": "EUR",
       "price": 118.4782,
       "marketDate": "2026-12-23",
-      "updatedAt": "2026-12-24T23:40:23.112Z",
+      "updatedAt": "2026-12-25T23:30:04.420Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -354,7 +354,7 @@
       "currency": "DKK",
       "price": 152.8385,
       "marketDate": "2026-12-22",
-      "updatedAt": "2026-12-24T23:40:23.112Z",
+      "updatedAt": "2026-12-25T23:30:04.420Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -746,7 +746,7 @@
       "currency": "DKK",
       "price": 239.4344,
       "marketDate": "2026-12-22",
-      "updatedAt": "2026-12-24T23:40:23.112Z",
+      "updatedAt": "2026-12-25T23:30:04.420Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
