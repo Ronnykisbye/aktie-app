@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-31T00:33:56.073Z",
-  "lastTradingDay": "2026-12-30",
+  "updatedAt": "2027-01-01T00:51:44.483Z",
+  "lastTradingDay": "2026-12-31",
   "source": "official-nordea",
-  "runId": 1798677236804,
+  "runId": 1798764705289,
   "items": [
     {
       "name": "Nordea Empower Europe Fund BQ",
       "isin": "LU3076185670",
       "currency": "EUR",
-      "price": 119.9952,
-      "marketDate": "2026-12-30",
-      "updatedAt": "2026-12-31T00:33:56.073Z",
+      "price": 119.8672,
+      "marketDate": "2026-12-31",
+      "updatedAt": "2027-01-01T00:51:44.483Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -357,6 +357,10 @@
         {
           "date": "2026-12-30T12:00:00.000Z",
           "price": 119.9952
+        },
+        {
+          "date": "2026-12-31T12:00:00.000Z",
+          "price": 119.8672
         }
       ]
     },
@@ -364,9 +368,9 @@
       "name": "Nordea Invest Europe Enhanced KL 1",
       "isin": "DK0060949964",
       "currency": "DKK",
-      "price": 155.4603,
-      "marketDate": "2026-12-29",
-      "updatedAt": "2026-12-31T00:33:56.073Z",
+      "price": 155.7202,
+      "marketDate": "2026-12-30",
+      "updatedAt": "2027-01-01T00:51:44.483Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -761,6 +765,10 @@
         {
           "date": "2026-12-29T12:00:00.000Z",
           "price": 155.4603
+        },
+        {
+          "date": "2026-12-30T12:00:00.000Z",
+          "price": 155.7202
         }
       ]
     },
@@ -768,9 +776,9 @@
       "name": "Nordea Invest Global Enhanced KL 1",
       "isin": "DK0060949881",
       "currency": "DKK",
-      "price": 242.9962,
-      "marketDate": "2026-12-29",
-      "updatedAt": "2026-12-31T00:33:56.073Z",
+      "price": 242.4956,
+      "marketDate": "2026-12-30",
+      "updatedAt": "2027-01-01T00:51:44.483Z",
       "source": "official-nordea",
       "historyVersion": 2,
       "history": [
@@ -1181,6 +1189,10 @@
         {
           "date": "2026-12-29T12:00:00.000Z",
           "price": 242.9962
+        },
+        {
+          "date": "2026-12-30T12:00:00.000Z",
+          "price": 242.4956
         }
       ]
     }
